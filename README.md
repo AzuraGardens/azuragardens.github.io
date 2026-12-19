@@ -28,6 +28,9 @@ Site en ligne : **https://azuragardens.github.io** (dépôt `AzuraGardens/azurag
 npm run deploy     # génère le site et le publie sur la branche gh-pages
 ```
 
+Le dépôt utilise le compte GitHub actif de `gh`. Si plusieurs comptes sont connectés sur la machine :
+`gh auth switch --user AzuraGardens` avant de publier.
+
 GitHub Pages sert la branche `gh-pages` (Settings → Pages → Source : *Deploy from a branch* → `gh-pages` / root).
 Pour une publication automatique à chaque `git push`, voir `outils/github-actions-deploy.yml`
 (à placer dans `.github/workflows/` ; nécessite un jeton GitHub avec la permission « workflow »).
