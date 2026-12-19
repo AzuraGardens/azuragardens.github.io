@@ -1,0 +1,12 @@
+{
+  "name": "azura-gardens",
+  "private": true,
+  "description": "Site vitrine AZURA GARDENS — jardinier paysagiste sur la Côte d’Azur",
+  "type": "module",
+  "scripts": {
+    "build": "node build.mjs",
+    "preview": "node build.mjs && npx --yes http-server dist -p 4173 -c-1",
+    "deploy": "node deploy.mjs"
+  },
+  "engines": { "node": ">=18" }
+}
