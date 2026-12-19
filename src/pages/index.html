@@ -5,9 +5,7 @@
   "bodyClass": "has-hero"
 } -->
     <section class="hero">
-      <div class="hero-media">
-        <img src="assets/img/hero-laurier-rose-apres-2000.webp" srcset="assets/img/hero-laurier-rose-apres-1280.webp 1280w, assets/img/hero-laurier-rose-apres-2000.webp 2000w" sizes="100vw" alt="Laurier-rose taillé en boule dans un jardin méditerranéen, mer en arrière-plan" fetchpriority="high">
-      </div>
+      <div class="hero-deco" aria-hidden="true">{{> logo-mark}}</div>
       <div class="container hero-content">
         <p class="eyebrow eyebrow-light fade-up">Jardinier paysagiste · Côte d’Azur</p>
         <h1 class="display">
@@ -20,14 +18,10 @@
           <a class="btn btn-outline-light btn-lg" href="realisations.html">Nos réalisations</a>
         </div>
         <ul class="trust fade-up">
-          <li>Devis gratuit &amp; sans engagement</li>
+          <li>Devis gratuit et sans engagement</li>
           <li>Jusqu’à 50 % de crédit d’impôt*</li>
           <li>Déchets verts évacués</li>
         </ul>
-      </div>
-      <div class="hero-card">
-        <strong>Jardins méditerranéens</strong>
-        <span>Une élégance naturelle, toute l’année.</span>
       </div>
     </section>
 
@@ -45,16 +39,16 @@
           <h2 class="h2">Des jardins harmonieux, <em>élégants</em> et pensés pour durer.</h2>
           <blockquote class="quote">Chez AZURA GARDENS, nous imaginons, aménageons et entretenons vos espaces extérieurs avec passion et savoir-faire. Nous donnons vie à vos envies pour créer des jardins harmonieux, élégants et adaptés à votre environnement.</blockquote>
           <ul class="checks checks-2">
-            <li>Particuliers &amp; professionnels</li>
-            <li>Copropriétés &amp; résidences</li>
+            <li>Particuliers et professionnels</li>
+            <li>Copropriétés et résidences</li>
             <li>Entretien régulier ou ponctuel</li>
             <li>Finitions soignées, chantier propre</li>
           </ul>
           <a class="link-arrow" href="a-propos.html">Découvrir notre histoire</a>
         </div>
         <div class="photo-stack reveal" style="--d:.15s">
-          <div class="main"><img src="assets/img/olivier-2-apres-1200.webp" alt="Olivier taillé en boule parfaite devant une haie de lierre" loading="lazy" width="900" height="1200"></div>
-          <div class="inset"><img src="assets/img/glycine-apres-640.webp" alt="Glycine taillée devant un cabanon en pierre" loading="lazy" width="480" height="640"></div>
+          <div class="main"><img src="assets/img/olivier-boule-apres-768.webp" alt="Arbre taillé en boule régulière à l’angle d’une rue" loading="lazy" width="768" height="1024"></div>
+          <div class="inset"><img src="assets/img/olivier-boule-avant-480.webp" alt="Olivier au feuillage libre, avant la taille, au même angle de rue" loading="lazy" width="480" height="640"></div>
           <div class="badge"><span><b>50 %</b>de crédit d’impôt*</span></div>
         </div>
       </div>
@@ -80,7 +74,7 @@
             <img src="assets/img/tonte-640.webp" alt="" loading="lazy">
             <span class="num">02</span>
             <svg class="icon" viewBox="0 0 48 48" fill="none" stroke="currentColor" stroke-width="1.6" aria-hidden="true"><path d="M6 40h36"/><path d="M10 40c1-6 2-10 2-14M16 40c0-5 1-9 3-13M22 40c0-6 0-11 2-16M28 40c0-5 1-9 4-13M34 40c0-4 1-8 3-11"/></svg>
-            <h3>Tonte &amp; débroussaillage</h3>
+            <h3>Tonte et débroussaillage</h3>
             <p>Des espaces propres, entretenus et maîtrisés toute l’année.</p>
             <span class="more">Découvrir →</span>
           </a>
@@ -88,7 +82,7 @@
             <img src="assets/img/haie-cypres-3m-640.webp" alt="" loading="lazy">
             <span class="num">03</span>
             <svg class="icon" viewBox="0 0 48 48" fill="none" stroke="currentColor" stroke-width="1.6" aria-hidden="true"><circle cx="13" cy="36" r="5"/><circle cx="25" cy="38" r="5"/><path d="m16 32 24-22M22 34 40 14"/></svg>
-            <h3>Taille de haies &amp; arbustes</h3>
+            <h3>Taille de haies et arbustes</h3>
             <p>Des végétaux structurés, harmonieux et en bonne santé.</p>
             <span class="more">Découvrir →</span>
           </a>
@@ -104,7 +98,7 @@
             <img src="assets/img/pittosporum-4-640.webp" alt="" loading="lazy">
             <span class="num">05</span>
             <svg class="icon" viewBox="0 0 48 48" fill="none" stroke="currentColor" stroke-width="1.6" aria-hidden="true"><circle cx="24" cy="18" r="4"/><path d="M24 14c0-5 6-6 6-2s-6 6-6 6M24 14c0-5-6-6-6-2s6 6 6 6M28 18c5 0 6 6 2 6s-6-6-6-6M20 18c-5 0-6 6-2 6s6-6 6-6M24 22v20M24 34c-4-4-9-4-10-2M24 38c4-4 9-4 10-2"/></svg>
-            <h3>Plantation &amp; massifs</h3>
+            <h3>Plantation et massifs</h3>
             <p>Des compositions végétales harmonieuses, adaptées au climat.</p>
             <span class="more">Découvrir →</span>
           </a>
@@ -186,7 +180,7 @@
         </div>
         <ol class="steps">
           <li class="step reveal"><h3>Prise de contact</h3><p>Appelez-nous ou remplissez le formulaire en décrivant votre besoin, photos à l’appui si vous le souhaitez.</p></li>
-          <li class="step reveal" style="--d:.08s"><h3>Visite &amp; devis</h3><p>Nous venons découvrir votre extérieur et vous remettons un devis clair, gratuit et détaillé.</p></li>
+          <li class="step reveal" style="--d:.08s"><h3>Visite et devis</h3><p>Nous venons découvrir votre extérieur et vous remettons un devis clair, gratuit et détaillé.</p></li>
           <li class="step reveal" style="--d:.16s"><h3>Intervention</h3><p>Nous réalisons les travaux aux dates convenues, avec soin, et évacuons les déchets verts.</p></li>
           <li class="step reveal" style="--d:.24s"><h3>Suivi</h3><p>Nous restons à vos côtés pour un entretien régulier, au rythme des saisons.</p></li>
         </ol>
